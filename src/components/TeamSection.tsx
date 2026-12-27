@@ -14,7 +14,7 @@ export function TeamSection() {
           description="Built collaboratively by Team Nextplay to combine mobile sensors, real-time cloud infrastructure, open routing APIs, and AI guidance into a cohesive road-safety prototype."
         />
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mx-auto mt-14 grid max-w-3xl gap-6 sm:grid-cols-2">
           {TEAM_MEMBERS.map((member, idx) => (
             <Reveal key={member.name} delay={idx * 0.08} className="h-full">
               <div className="group glass-panel glass-panel-hover flex h-full flex-col items-center rounded-3xl p-7 text-center">

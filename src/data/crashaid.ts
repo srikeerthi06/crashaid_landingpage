@@ -473,13 +473,6 @@ export const PROTOTYPE_CAPABILITIES = [
 
 export const TEAM_MEMBERS = [
   {
-    name: 'Vengala Abhinay',
-    role: 'Team Lead',
-    focus: 'Product architecture, platform coordination & overall delivery',
-    initials: 'VA',
-    accent: 'from-[#00D4FF] to-[#0077B6]',
-  },
-  {
     name: 'Mandadi Srikeerthi',
     role: 'Crash Detection & GPS Tracking',
     focus: 'Accelerometer telemetry, speed validation & live location tracking',
@@ -492,12 +485,5 @@ export const TEAM_MEMBERS = [
     focus: 'Cloud sync, auth workflows & multi-channel SOS notification pipeline',
     initials: 'MJ',
     accent: 'from-[#38BDF8] to-[#1D4ED8]',
-  },
-  {
-    name: 'Reniguntla Sreenivasulu',
-    role: 'Hospital Routing, APIs & Testing',
-    focus: 'OpenStreetMap, OSRM routing, SQLite dataset & automated testing',
-    initials: 'RS',
-    accent: 'from-[#22D3EE] to-[#0F766E]',
   },
 ] as const;
